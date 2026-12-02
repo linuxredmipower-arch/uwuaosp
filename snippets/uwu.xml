@@ -55,7 +55,7 @@
    <project path="vendor/uwu-prebuilts" name="platform_vendor_uwu-prebuilts" remote="uwuAOSP" />
    
    <project path="uwu-sdk" name="platform_uwu-sdk" remote="uwuAOSP" />
-   <project path="uwuCLI" name="uwuCLI" remote="UwUniverse" />
+   <project path="uwuCLI" name="uwuCLI" remote="uwuAOSP" />
 
    <project path="packages/apps/CatShare" name="platform_packages_apps_CatShare" remote="uwuAOSP" />
    <project path="packages/apps/ColumbusService" name="platform_packages_apps_ColumbusService" remote="uwuAOSP" />
